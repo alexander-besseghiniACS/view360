@@ -1,0 +1,7 @@
+.view360-canvas {
+    position: absolute;
+}
+
+.view360-container {
+    aspect-ratio: 2;
+}

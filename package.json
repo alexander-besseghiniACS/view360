@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@egjs/view360": "^3.6.4"
+  }
+}
